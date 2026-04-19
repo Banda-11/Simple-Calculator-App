@@ -1,0 +1,27 @@
+.root { -fx-background-color: #121212; }
+
+#lblHistory { -fx-text-fill: #888888; -fx-font-size: 20px; }
+#lblDisplay { -fx-text-fill: #EAE3CB; -fx-font-size: 55px; }
+
+.button {
+    -fx-font-weight: bold;
+    -fx-font-size: 24px;
+    -fx-background-radius: 25px;
+    -fx-background-insets: 5px;
+    -fx-cursor: hand;
+}
+
+.number-button { -fx-background-color: #2D2722; -fx-text-fill: #EAE3CB; }
+.special-button { -fx-background-color: #443D36; -fx-text-fill: #EAE3CB; }
+.operator-button { -fx-background-color: #443D36; -fx-text-fill: #F5BF5D; }
+.equal-button { -fx-background-color: linear-gradient(to bottom, #F5BF5D, #E58623); -fx-text-fill: #121212; }
+
+.mode-button {
+    -fx-background-color: transparent;
+    -fx-border-color: #443D36;
+    -fx-border-width: 2px;
+    -fx-border-radius: 20px;
+    -fx-text-fill: #EAE3CB;
+    -fx-font-size: 14px;
+    -fx-padding: 5 15 5 15;
+}
